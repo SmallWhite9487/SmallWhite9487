@@ -14,7 +14,7 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: gist
-          committer_gist: <GIST_ID>
+          committer_gist: 6d92685fcfe48f8391e9c77e0f79a1fc
           user: SmallWhite9487
           filename: profile.svg
           template: classic
