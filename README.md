@@ -10,7 +10,7 @@
       alt="Gmail" />
   </a>
   <a href="https://discord.com/users/smallwhite9487">
-    <img src="https://img.shields.io/badge/-@smallwhite9487-0e83cd?style=flat-square&logo=Discord&logoColor=purple"
+    <img src="https://img.shields.io/badge/-@SmallWhite9487-0e83cd?style=flat-square&logo=Discord&logoColor=purple"
       alt="Discord" />
   </a>
   <a href="https://blog.smallweb.work">
@@ -19,4 +19,4 @@
   </a>
 </div>
 
-> *<small>夢？自分でもわかりません...</small>*
+> *<small>夢は？自分でもわかりません...</small>*
